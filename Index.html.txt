@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: 'Arial', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f2f5; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; width: 350px; }
+        h2 { color: #333; }
+        .yt-button {
+            background-color: #FF0000; color: white; border: none; padding: 12px 25px;
+            cursor: pointer; border-radius: 30px; font-weight: bold; font-size: 16px;
+            transition: 0.3s; margin-top: 20px; text-decoration: none; display: inline-block;
+        }
+        .yt-button:hover { background-color: #cc0000; transform: scale(1.05); }
+        #javob {
+            margin-top: 20px; padding: 15px; background-color: #d4edda;
+            color: #155724; border-radius: 8px; display: none; font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Veral Test Savoli</h2>
+    <p>Dunyodagi eng katta okean qaysi?</p>
+
+    <!-- YouTube Tugmasi -->
+    <button class="yt-button" onclick="shoshilmang()">
+        🔴 YouTube: Javobni ko'rish
+    </button>
+
+    <!-- Yashirin Javob -->
+    <div id="javob">To'g'ri javob: Tinch okeani! 🌊</div>
+</div>
+
+<script>
+    function shoshilmang() {
+        // 1. Javobni ekranda chiqarish
+        document.getElementById("javob").style.display = "block";
+        
+        // 2. YouTube-ga o'tkazish (ixtiyoriy: o'z kanalingiz linkini qo'ying)
+        // window.open("https://youtube.com/@sizning_kanalingiz", "_blank");
+    }
+</script>
+
+</body>
+</html>
